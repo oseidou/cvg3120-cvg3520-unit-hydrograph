@@ -43,7 +43,7 @@ Students use the [online app](https://cvg3120-cvg3520-unit-hydrograph.streamlit.
 - **English manual (PDF):** [Rainfall-Runoff Transformation Manual](docs/CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf).
 - **Manuel français (PDF) :** [Manuel de transformation pluie-débit](docs/CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf).
 
-Both one-page guides are available from the language-specific buttons near the top of the app. They contain practical instructions without theory or fixed storm-date examples. Keep the `docs` folder alongside `app.py`; the PDFs are bundled and need no PDF-generation software at runtime. The older `CVG3120_CVG3520_User_Manual.pdf` path remains an English copy for existing links.
+Both four-page guides are available from the language-specific buttons near the top of the app. They contain practical instructions without theory or fixed storm-date examples. Keep the `docs` folder alongside `app.py`; the PDFs are bundled and need no PDF-generation software at runtime. The older `CVG3120_CVG3520_User_Manual.pdf` path remains an English copy for existing links.
 
 ## First run
 
@@ -98,8 +98,8 @@ For calibration, compare **observed direct runoff** with **UH modeled direct run
 - `hydro.py`: event-model calculations.
 - `requirements.txt`: Python runtime dependencies.
 - `sample_daily_rainfall_streamflow.csv`: complete synthetic teaching dataset.
-- `docs/CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf`: one-page English manual.
-- `docs/CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf`: manuel français d’une page.
+- `docs/CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf`: four-page English manual.
+- `docs/CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf`: manuel français de quatre pages.
 
 ## Interface update
 

@@ -14,8 +14,8 @@ with intro:
     st.caption('Results update automatically when you change a control. Start with the sample data to learn the workflow.')
 with help_column:
     manual_options = [
-        ('English manual (PDF)', 'CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf', 'manual_en', 'One-page guide: use your assignment data and storm dates. No installation required.'),
-        ('Manuel français (PDF)', 'CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf', 'manual_fr', 'Guide d’une page : utilisez les données et les dates de votre devoir. Aucune installation requise.'),
+        ('English manual (PDF)', 'CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf', 'manual_en', 'Four-page guide: use your assignment data and storm dates. No installation required.'),
+        ('Manuel français (PDF)', 'CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf', 'manual_fr', 'Guide de quatre pages : utilisez les données et les dates de votre devoir. Aucune installation requise.'),
     ]
     for label, filename, download_key, description in manual_options:
         manual_path = Path(__file__).resolve().parent / 'docs' / filename
