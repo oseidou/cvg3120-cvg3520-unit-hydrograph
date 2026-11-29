@@ -13,20 +13,25 @@ with intro:
     st.markdown('**Load daily data → Calibrate one storm → Explore rainfall scenarios**')
     st.caption('Results update automatically when you change a control. Start with the sample data to learn the workflow.')
 with help_column:
-    manual_path = Path(__file__).resolve().parent / 'docs' / 'CVG3120_CVG3520_User_Manual.pdf'
-    if manual_path.is_file():
-        st.download_button(
-            'Download user manual (PDF)',
-            data=manual_path.read_bytes(),
-            file_name=manual_path.name,
-            mime='application/pdf',
-            key='user_manual',
-            type='primary',
-            on_click='ignore',
-            help='Step-by-step instructions, CSV formats, a worked example, and troubleshooting. No external account or website required.',
-        )
-    else:
-        st.info('The PDF manual belongs in the docs folder. Extract the complete app ZIP to restore the download.')
+    manual_options = [
+        ('English manual (PDF)', 'CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf', 'manual_en', 'One-page guide: use your assignment data and storm dates. No installation required.'),
+        ('Manuel français (PDF)', 'CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf', 'manual_fr', 'Guide d’une page : utilisez les données et les dates de votre devoir. Aucune installation requise.'),
+    ]
+    for label, filename, download_key, description in manual_options:
+        manual_path = Path(__file__).resolve().parent / 'docs' / filename
+        if manual_path.is_file():
+            st.download_button(
+                label,
+                data=manual_path.read_bytes(),
+                file_name=filename,
+                mime='application/pdf',
+                key=download_key,
+                type='primary' if download_key == 'manual_en' else 'secondary',
+                on_click='ignore',
+                help=description,
+            )
+        else:
+            st.info(f'{label}: temporarily unavailable. Please contact the instructor.')
 st.warning('**EDUCATIONAL TOOL ONLY** — For teaching and learning. Not validated for flood forecasting, infrastructure design, dam operation, or safety-critical decisions.')
 
 with st.expander('Quick start — try the sample data first'):

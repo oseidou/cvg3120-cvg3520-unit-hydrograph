@@ -10,7 +10,7 @@ This repository is ready to deploy as a single Streamlit app.
 2. Choose **Create app**, then **Yup, I have an app**.
 3. Select this repository, branch **main**, and main file path **app.py**.
 4. In **Advanced settings**, select **Python 3.12**. No secrets are required.
-5. Deploy, then check that the synthetic example shows **4.50 mm/day** and the **Download user manual (PDF)** button works.
+5. Deploy, then check that the synthetic example shows **4.50 mm/day** and both PDF manual download buttons work.
 
 Keep the files at the repository root and preserve the `docs/` directory. `requirements.txt` pins the five top-level packages used in the checked runtime. No operating-system packages or PDF-generation packages are needed. GitHub updates to this deployment branch are picked up by Community Cloud.
 
@@ -36,11 +36,14 @@ python -m streamlit run app.py
 
 If no browser opens, visit the local URL printed in the terminal. Stop the app with Ctrl+C.
 
-## PDF user manual
+## English and French PDF manuals
 
-Use **Download user manual (PDF)** near the top of the app. The manual is also included at [`docs/CVG3120_CVG3520_User_Manual.pdf`](docs/CVG3120_CVG3520_User_Manual.pdf).
+Students use the [online app](https://cvg3120-cvg3520-unit-hydrograph.streamlit.app/) directly in their browser; no installation is required. Use the watershed data, area and individual storm dates provided with the assignment.
 
-Keep the `docs` folder alongside `app.py`. The download resolves relative to the app file, so launching from another folder also works. The PDF is bundled; no external website or PDF-generation software is needed to use it. It remains accessible when an input file needs correction.
+- **English manual (PDF):** [Rainfall-Runoff Transformation Manual](docs/CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf).
+- **Manuel français (PDF) :** [Manuel de transformation pluie-débit](docs/CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf).
+
+Both one-page guides are available from the language-specific buttons near the top of the app. They contain practical instructions without theory or fixed storm-date examples. Keep the `docs` folder alongside `app.py`; the PDFs are bundled and need no PDF-generation software at runtime. The older `CVG3120_CVG3520_User_Manual.pdf` path remains an English copy for existing links.
 
 ## First run
 
@@ -95,8 +98,9 @@ For calibration, compare **observed direct runoff** with **UH modeled direct run
 - `hydro.py`: event-model calculations.
 - `requirements.txt`: Python runtime dependencies.
 - `sample_daily_rainfall_streamflow.csv`: complete synthetic teaching dataset.
-- `docs/CVG3120_CVG3520_User_Manual.pdf`: six-page student manual.
+- `docs/CVG3120_CVG3520_Rainfall_Runoff_Transformation_Manual_EN.pdf`: one-page English manual.
+- `docs/CVG3120_CVG3520_Manuel_Transformation_Pluie_Debit_FR.pdf`: manuel français d’une page.
 
 ## Interface update
 
-Added a prominent PDF manual download, a sample-data quick start, CSV format and preview panels, explanatory control help, clearer response-length and daily-flow labels, advanced smoothing settings, and friendly input checks. The hydrology engine is unchanged.
+Added English and French PDF manual downloads, a sample-data quick start, CSV format and preview panels, explanatory control help, clearer response-length and daily-flow labels, advanced smoothing settings, and friendly input checks. The hydrology engine is unchanged.
